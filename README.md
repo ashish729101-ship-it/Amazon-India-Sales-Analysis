@@ -44,8 +44,9 @@ An independent data analytics portfolio project focused on analysing Amazon Indi
 These records were identified for further review rather than automatically treated as invalid.
 
 ## Project Files
-- [View Sales Performance Dashboard (PDF)](Amazon_Sales_Performance_Dashboard.pdf) – Static PDF export of the Excel dashboard.
-Additional SQL, Python and Power BI analysis will be added as those stages are completed.
+
+- [View Sales Performance Dashboard (PDF)](Amazon_Sales_Performance_Dashboard.pdf)
+- [View Business Insights & Recommendations (PDF)](Amazon_Business_Insights_Recommendations.pdf)
 
 ## Disclaimer
 This is an independent educational portfolio project based on a publicly available Kaggle dataset. It is not an official Amazon project and does not represent Amazon's internal business data.
