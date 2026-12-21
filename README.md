@@ -44,8 +44,7 @@ An independent data analytics portfolio project focused on analysing Amazon Indi
 These records were identified for further review rather than automatically treated as invalid.
 
 ## Project Files
-- `Amazon_Sales_Performance_Dashboard.pdf` – Interactive dashboard exported as PDF.
-
+- [View Sales Performance Dashboard (PDF)](Amazon_Sales_Performance_Dashboard.pdf) – Static PDF export of the Excel dashboard.
 Additional SQL, Python and Power BI analysis will be added as those stages are completed.
 
 ## Disclaimer
